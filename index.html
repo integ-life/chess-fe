@@ -1,28 +1,109 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chess · 国际象棋 — Integ.Life</title>
-      <meta name="description" content="Learn and play chess with courses, Stockfish, analysis, online matches and synced games." />
-    <meta property="og:title" content="Chess · 国际象棋 — Integ.Life" />
-    <meta property="og:description" content="Learn and play chess with courses, Stockfish, analysis, online matches and synced games." />
+    <title>Mate in 1 Chess Puzzles, Free, No Sign-Up | Integ Chess</title>
+    <meta name="description" content="Solve five mate-in-one chess puzzles right on the page, then play a full game against an easy bot or with a friend on one screen. Free, no account, no download." />
+    <meta property="og:title" content="Mate in 1 Chess Puzzles, Free, No Sign-Up | Integ Chess" />
+    <meta property="og:description" content="Solve five mate-in-one chess puzzles right on the page, then play a full game against an easy bot or with a friend on one screen. Free, no account, no download." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://chess.integ.life/" />
     <meta property="og:image" content="https://chess.integ.life/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Chess · 国际象棋 — Integ.Life" />
+    <meta property="og:image:alt" content="Integ Chess" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Chess · 国际象棋 — Integ.Life" />
-    <meta name="twitter:description" content="Learn and play chess with courses, Stockfish, analysis, online matches and synced games." />
+    <meta name="twitter:title" content="Mate in 1 Chess Puzzles, Free, No Sign-Up | Integ Chess" />
+    <meta name="twitter:description" content="Solve five mate-in-one chess puzzles right on the page, then play a full game against an easy bot or with a friend on one screen. Free, no account, no download." />
     <meta name="twitter:image" content="https://chess.integ.life/og.png" />
     <link rel="canonical" href="https://chess.integ.life/" />
-  <script type="module" crossorigin src="/assets/index-D5-2jOjA.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BUC5uH-h.css">
-<link rel="manifest" href="/manifest.webmanifest"></head>
+    <script>
+      // Before first paint: signed-in visitors never see the public block, /play/ sends them to the app,
+      // the saved board theme applies at once, and non-English visitors do not see English flash.
+      (function (d, l) {
+        try {
+          var h = d.documentElement, s = window.localStorage, t = s.getItem('chess.auth.token'), c = s.getItem('chess.board.theme'), p = s.getItem('chess.locale')
+          if (t && /^\/play\/?$/.test(l.pathname)) { l.replace('/#/play'); return }
+          if (t || l.hash.indexOf('#/?token=') === 0) h.classList.add('has-session')
+          if (/^#\/engine-lab/.test(l.hash)) h.classList.add('no-public')
+          c = /^(classic|rosewood|neon|starlight)$/.test(c) ? c : 'classic'
+          h.setAttribute('data-board-theme', c)
+          h.setAttribute('data-integ-theme', c === 'classic' ? 'light' : 'dark')
+          if (/^(zh|es|fr|de|id|ja|ko)/i.test(p || navigator.language || 'en')) {
+            h.classList.add('i18n-pending')
+            setTimeout(function () { h.classList.remove('i18n-pending') }, 1500)
+          }
+        } catch (e) {}
+      })(document, location)
+    </script>
+    <script type="module" crossorigin src="/assets/index-V6HEduK0.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DBhUwSVf.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
+    <main id="public" class="pub" data-view="home">
+      <section class="pub-hero" aria-labelledby="pub-h1">
+        <h1 id="pub-h1" class="pub-title" data-i18n="h.h1">Chess puzzles: mate in one move</h1>
+        <p class="pub-lead" data-i18n="h.instruction">White to move. Tap a piece, then tap where it goes.</p>
+        <div class="pub-board" id="pub-board">
+          <img data-static src="/landing/puzzle-1.svg" width="480" height="480" alt="Puzzle 1. White: king g1, rook a1, pawns f2, g2, h2. Black: king g8, pawns f7, g7, h7. White to move." />
+          <noscript><p class="pub-noscript">This is puzzle 1. The answer is rook to a8. Turn on JavaScript to play it on the board.</p></noscript>
+        </div>
+        <div class="pub-status" id="pub-status">
+          <div class="pub-live" id="pub-live"><p class="pub-counter" data-static>Puzzle 1 of 5</p><p class="pub-feedback" data-static></p></div>
+          <div class="pub-actions">
+            <a class="pub-btn pub-btn--primary" href="/play/" data-portal="play" data-obj="hero" data-i18n="h.playLink">Play a full game</a>
+            <button class="pub-btn pub-btn--ghost pub-wide-only" type="button" data-signin="hero" data-i18n="c.signIn">Sign in</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="pub-what">
+        <h2 id="pub-what" data-i18n="h.whatH">What you can do here</h2>
+        <div class="pub-cards">
+          <article class="pub-card">
+            <h3 data-i18n="h.card1H">Five mate-in-one puzzles</h3>
+            <p data-i18n="h.card1T">Short positions where one move ends the game. Each one teaches a pattern you will meet in real games: back rank, ladder, queen and bishop, Scholar's mate, smothered mate.</p>
+          </article>
+          <article class="pub-card">
+            <h3 data-i18n="h.card2H">A board you can use right now</h3>
+            <p data-i18n="h.card2T">Play a whole game against an easy bot, or pass the phone and play a friend on one screen. Nothing to install.</p>
+            <p><a class="pub-link" href="/play/" data-portal="play" data-obj="card" data-i18n="h.card2Link">Open the board</a></p>
+          </article>
+          <article class="pub-card">
+            <h3 data-i18n="h.card3H">More with a free account</h3>
+            <p data-i18n="h.card3T">Play Stockfish at ten levels, analyse any position, get matched with another player or open a room for a friend, and keep your games on every device.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="pub-section pub-signin" id="pub-signin" aria-labelledby="pub-signin-h">
+        <div class="pub-card">
+          <h2 id="pub-signin-h" data-i18n="c.signinH">Sign in</h2>
+          <p class="pub-signin-line" data-i18n="h.signinLine">Chess uses your Integ.Life account.</p>
+          <p class="pub-signin-deep" data-i18n="c.signinDeep">Sign in to open this page.</p>
+          <div id="pub-signin-error"></div>
+          <button class="pub-btn pub-btn--primary" type="button" data-signin="card" data-i18n="c.continueWith">Continue with Integ.Life</button>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="pub-faq">
+        <h2 id="pub-faq" data-i18n="c.faqH">Questions</h2>
+        <details class="pub-faq"><summary data-i18n="h.q1">Do I need an account?</summary><p data-i18n="h.a1">No. The puzzles and the board on the Play page work without one. An account is only needed for Stockfish, analysis, online games and saved games.</p></details>
+        <details class="pub-faq"><summary data-i18n="h.q2">Is it free?</summary><p data-i18n="h.a2">Yes. The puzzles and the board cost nothing.</p></details>
+        <details class="pub-faq"><summary data-i18n="h.q3">What is mate in one?</summary><p data-i18n="h.a3">A position where one move gives checkmate: the king is attacked and has no way to escape, block or capture. Finding these fast is the first tactical skill in chess.</p></details>
+        <details class="pub-faq"><summary data-i18n="h.q4">Can I play against the computer without signing in?</summary><p data-i18n="h.a4">Yes, against the easy bot on the Play page. It runs in your browser and plays at beginner level. The Stockfish opponent, with ten levels, needs an account because it runs on our server.</p></details>
+        <details class="pub-faq"><summary data-i18n="h.q5">Can two people play on one phone?</summary><p data-i18n="h.a5">Yes. Open the Play page, choose Two players, and take turns on the same screen.</p></details>
+        <details class="pub-faq"><summary data-i18n="h.q6">Does it work on a phone?</summary><p data-i18n="h.a6">Yes. Tap a piece, then tap a square. No dragging is needed.</p></details>
+      </section>
+
+      <footer class="pub-footer">
+        <a href="/play/" data-portal="play" data-obj="footer" data-i18n="h.footerPlay">Play</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://integ.life/">Integ.Life</a>
+      </footer>
+    </main>
   </body>
 </html>

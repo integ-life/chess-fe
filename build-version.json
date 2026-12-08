@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/chess",
   "service": "chess.integ.life",
-  "version": "git-c63f6f08c4e6",
-  "commit": "c63f6f08c4e65c3bf968ddf8933bb9361ef9d4d0",
-  "builtAt": "2026-12-06T04:21:38.467Z",
+  "version": "git-e88353816098",
+  "commit": "e883538160987a3ba8c8b8f837bebfe180082b87",
+  "builtAt": "2026-12-08T12:12:25.342Z",
   "dirty": false,
   "uiVersion": "0.6.1"
 }

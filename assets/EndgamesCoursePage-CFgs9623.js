@@ -1,0 +1,1 @@
+import{V as e}from"./index-G0WVo2xb.js";import{t}from"./CourseComingSoon-PCUlsOCl.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`endgames`})}export{r as default};

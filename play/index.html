@@ -19,6 +19,22 @@
     <meta name="twitter:description" content="Play chess in your browser right now: pass and play with a friend on one device, or try the easy bot. No account, no download. Sign in for Stockfish and online games." />
     <meta name="twitter:image" content="https://chess.integ.life/og.png" />
     <link rel="canonical" href="https://chess.integ.life/play/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Integ Chess",
+        "url": "https://chess.integ.life/play/",
+        "description": "Play chess in your browser right now: pass and play with a friend on one device, or try the easy bot. No account, no download. Sign in for Stockfish and online games.",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": ["en", "zh", "es", "fr", "de", "id", "ja", "ko"],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Integ Life", "url": "https://integ.life/" }
+      }
+    </script>
     <script>
       // Before first paint: signed-in visitors never see the public block, /play/ sends them to the app,
       // the saved board theme applies at once, and non-English visitors do not see English flash.
@@ -39,7 +55,7 @@
       })(document, location)
     </script>
     <style>.has-session #public, .no-public #public { display: none }</style>
-    <script type="module" crossorigin src="/assets/index-CWYvr91k.js"></script>
+    <script type="module" crossorigin src="/assets/index-DrUrnfk6.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DBhUwSVf.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>

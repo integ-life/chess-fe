@@ -1,0 +1,1 @@
+import{V as e}from"./index-1RJi0IMD.js";import{t}from"./CourseComingSoon-e_Ghybm5.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`practice`})}export{r as default};

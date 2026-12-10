@@ -1,0 +1,1 @@
+import{V as e}from"./index-BZo-vBpJ.js";import{t}from"./CourseComingSoon-C1nlf8Yy.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`tactics`})}export{r as default};

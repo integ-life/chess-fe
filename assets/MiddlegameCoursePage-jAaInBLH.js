@@ -1,0 +1,1 @@
+import{V as e}from"./index-DX6NhEDH.js";import{t}from"./CourseComingSoon-oGYdiY0l.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`middlegame-evaluation`})}export{r as default};

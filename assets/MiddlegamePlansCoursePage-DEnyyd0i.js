@@ -1,0 +1,1 @@
+import{V as e}from"./index-Chraapzm.js";import{t}from"./CourseComingSoon-CW3hDidd.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`middlegame-plans`})}export{r as default};

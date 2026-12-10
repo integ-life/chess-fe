@@ -1,0 +1,1 @@
+import{V as e}from"./index-mk18Kb-j.js";import{t}from"./CourseComingSoon-5vqJPFc_.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`tactics`})}export{r as default};

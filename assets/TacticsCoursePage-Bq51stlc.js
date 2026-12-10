@@ -1,0 +1,1 @@
+import{V as e}from"./index-ChQzo_qp.js";import{t}from"./CourseComingSoon-CpikISNo.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`tactics`})}export{r as default};

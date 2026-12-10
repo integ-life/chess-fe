@@ -1,1 +1,0 @@
-import{V as e}from"./index-DYqlgJ_v.js";import{t}from"./CourseComingSoon-Dr8A_Wo-.js";var n=e();function r(){return(0,n.jsx)(t,{stageId:`middlegame-plans`})}export{r as default};
